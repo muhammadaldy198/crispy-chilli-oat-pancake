@@ -3,6 +3,8 @@
 import os
 
 # One pan, basic fridge staples, ready before a morning class.
+# Crisp edge, soft centre, chilli oil over the top.
+# Amounts are for one hungry student, no leftovers to store.
 MESSAGE = """Fridge-Raid Crispy Chilli Oat Pancake
 Serves 1, one pan, 9 minutes. About 40g protein.
 Ingredients: 2 eggs; 60g rolled oats; 100g Greek yogurt; 80g frozen peas; 30g grated cheddar; 1 spring onion, sliced; 1/2 tsp smoked paprika; 1/4 tsp salt; 1 tsp cooking oil; 1 tsp chilli oil.
